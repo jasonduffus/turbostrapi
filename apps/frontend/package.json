@@ -17,7 +17,7 @@
     "@strapi/blocks-react-renderer": "^1.0.0-beta.0",
     "@turbostrapi/cva": "*",
     "@turbostrapi/ui": "*",
-    "next": "^14.0.4",
+    "next": "^15.5.15",
     "next-themes": "^0.3.0",
     "qs": "^6.11.2",
     "react": "^18.2.0",
